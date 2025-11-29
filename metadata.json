@@ -1,0 +1,5 @@
+{
+  "name": "GlassNews",
+  "description": "A premium, SwiftUI-inspired news aggregator powered by Gemini AI, featuring glassmorphism design, smart summarization, and offline caching.",
+  "requestFramePermissions": []
+}
