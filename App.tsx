@@ -1,9 +1,8 @@
-import React, { useState, useEffect, useCallback, useRef } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { 
   Home, 
   Globe, 
   Search, 
-  Menu, 
   ChevronRight, 
   Clock, 
   RefreshCw,
@@ -15,7 +14,7 @@ import {
 } from 'lucide-react';
 import { fetchNews } from './services/geminiService';
 import { NewsArticle, NewsCategory, FetchStatus, Language } from './types';
-import { GlassCard, Badge, Spinner, SkeletonCard, LanguageToggle } from './components/UIComponents';
+import { GlassCard, Badge, SkeletonCard, LanguageToggle } from './components/UIComponents';
 
 // --- Translation Dictionary ---
 const translations = {

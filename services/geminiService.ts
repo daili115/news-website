@@ -1,7 +1,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { NewsArticle, NewsCategory, Language } from "../types";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_API_KEY });
 
 const CACHE_KEY_PREFIX = 'glassnews_cache_';
 const CACHE_DURATION = 24 * 60 * 60 * 1000; // 24 hours
